@@ -17,5 +17,5 @@ if __name__ == '__main__':
     while quiz.has_question():
         quiz.next_question()
 
-    print("You have complete the quiz.")
+    print("You have completed the quiz.")
     print(f"Your final score is: {quiz.score}/{quiz.question_number}.")

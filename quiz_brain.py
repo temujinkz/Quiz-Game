@@ -21,5 +21,5 @@ class QuizBrain:
         else:
             print("Wrong ❌")
         print(f"The correct answer was: {current_answer}.")
-        print(f"Your current score is: {self.score}/{self.question_number} .")
+        print(f"Your current score is: {self.score}/{self.question_number}.")
         print("===========================================================")
